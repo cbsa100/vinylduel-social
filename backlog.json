@@ -13814,7 +13814,7 @@
   },
   {
    "id": "yt-reel-cd-list-defined-2010s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -13834,11 +13834,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b0e6e08cf30ce2bf04aeec7"
   },
   {
    "id": "yt-cd-list-defined-2010s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -13860,11 +13861,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b0e6e0bd9c179bf355f3bf6"
   },
   {
    "id": "yt-ttv-cd-list-defined-2010s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -13883,7 +13885,8 @@
       "title": "10 Songs That Defined the 2010s"
      }
     }
-   }
+   },
+   "bufferId": "6b0e6e0dd9c179bf355f3c62"
   },
   {
    "id": "ig-b2-duel-blackparade",
@@ -14133,7 +14136,7 @@
   },
   {
    "id": "yt-reel-cd-battle-meteora-minutestomidnight",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -14153,11 +14156,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b0e6e11ea667602cb95e6ae"
   },
   {
    "id": "yt-cd-battle-meteora-minutestomidnight",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -14179,11 +14183,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b0e6e13d9c179bf355f3dea"
   },
   {
    "id": "yt-ttv-cd-battle-meteora-minutestomidnight",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -14202,7 +14207,8 @@
       "title": "Meteora vs Minutes to Midnight: tracklist battle"
      }
     }
-   }
+   },
+   "bufferId": "6b0e6e15d9c179bf355f3e8d"
   },
   {
    "id": "yt-tt-b2-songs-thriller",
