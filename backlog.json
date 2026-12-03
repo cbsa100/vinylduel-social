@@ -14458,7 +14458,7 @@
   },
   {
    "id": "yt-reel-cd-quiz-foofighters",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -14478,11 +14478,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b111171d3dcc50e9522406c"
   },
   {
    "id": "yt-cd-quiz-foofighters",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -14504,11 +14505,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b1111725b599d9ceab7b7d8"
   },
   {
    "id": "yt-ttv-cd-quiz-foofighters",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -14527,7 +14529,8 @@
       "title": "How well do you know Foo Fighters?"
      }
     }
-   }
+   },
+   "bufferId": "6b1111745b599d9ceab7b852"
   },
   {
    "id": "ig-b2-tiermake-folklore",
@@ -14745,7 +14748,7 @@
   },
   {
    "id": "yt-reel-cd-foofighters",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -14765,11 +14768,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b11117829c7a3183cda0537"
   },
   {
    "id": "yt-cd-foofighters",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -14791,11 +14795,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b11117a5b599d9ceab7ba15"
   },
   {
    "id": "yt-ttv-cd-foofighters",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -14814,7 +14819,8 @@
       "title": "The 10 best songs by Foo Fighters"
      }
     }
-   }
+   },
+   "bufferId": "6b11117c29c7a3183cda062c"
   },
   {
    "id": "yt-reel-tt-st-underpressure",
