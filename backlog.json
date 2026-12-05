@@ -15070,7 +15070,7 @@
   },
   {
    "id": "yt-reel-cd-list-worst-duets",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -15090,11 +15090,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b13b43a7dfe7571aa378461"
   },
   {
    "id": "yt-cd-list-worst-duets",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -15116,11 +15117,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b13b43d791eaf0af25c8151"
   },
   {
    "id": "yt-ttv-cd-list-worst-duets",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -15139,7 +15141,8 @@
       "title": "The 10 Worst Duets Ever"
      }
     }
-   }
+   },
+   "bufferId": "6b13b43e791eaf0af25c81ae"
   },
   {
    "id": "ig-b2-inutero",
@@ -15381,7 +15384,7 @@
   },
   {
    "id": "yt-reel-cd-battle-mcr-blackparade-threecheers",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -15401,11 +15404,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b13b443440ea314296b1752"
   },
   {
    "id": "yt-cd-battle-mcr-blackparade-threecheers",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -15427,11 +15431,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b13b445eaa13026b648a83a"
   },
   {
    "id": "yt-ttv-cd-battle-mcr-blackparade-threecheers",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -15450,7 +15455,8 @@
       "title": "The Black Parade vs Three Cheers for Sweet Revenge: tracklist battle"
      }
     }
-   }
+   },
+   "bufferId": "6b13b447a9e9f3efc00c631b"
   },
   {
    "id": "tt-howitworks",
