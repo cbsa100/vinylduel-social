@@ -15706,7 +15706,7 @@
   },
   {
    "id": "yt-reel-cd-quiz-greenday",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -15726,11 +15726,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b1656df34ef1bbed706e105"
   },
   {
    "id": "yt-cd-quiz-greenday",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -15752,11 +15753,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b1656e134ef1bbed706e18d"
   },
   {
    "id": "yt-ttv-cd-quiz-greenday",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -15775,7 +15777,8 @@
       "title": "How well do you know Green Day?"
      }
     }
-   }
+   },
+   "bufferId": "6b1656e285735df2139fbc6d"
   },
   {
    "id": "yt-tt-b2-tier-ratm",
@@ -16009,7 +16012,7 @@
   },
   {
    "id": "yt-reel-cd-deftones",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -16029,11 +16032,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b1656e7a5bed0ae3e45fe52"
   },
   {
    "id": "yt-cd-deftones",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -16055,11 +16059,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b1656e985735df2139fbf8c"
   },
   {
    "id": "yt-ttv-cd-deftones",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -16078,7 +16083,8 @@
       "title": "The 10 best songs by Deftones"
      }
     }
-   }
+   },
+   "bufferId": "6b1656eaa5bed0ae3e45ff4c"
   },
   {
    "id": "yt-reel-tt-st-r-currents",
