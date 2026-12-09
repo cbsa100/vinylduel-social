@@ -16334,7 +16334,7 @@
   },
   {
    "id": "yt-reel-cd-list-worst-90s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -16354,11 +16354,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b18fa2e485da12a24fc538c"
   },
   {
    "id": "yt-cd-list-worst-90s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -16380,11 +16381,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b18fa47e863bd92c5fefaf6"
   },
   {
    "id": "yt-ttv-cd-list-worst-90s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -16403,7 +16405,8 @@
       "title": "The 10 Worst Songs of the 90s"
      }
     }
-   }
+   },
+   "bufferId": "6b18fa35485da12a24fc54b1"
   },
   {
    "id": "yt-tt-b2-rcpt-wywh",
@@ -16661,7 +16664,7 @@
   },
   {
    "id": "yt-reel-cd-battle-mcr-threecheers-dangerdays",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -16681,11 +16684,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b18fa3722af886300e9c566"
   },
   {
    "id": "yt-cd-battle-mcr-threecheers-dangerdays",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -16707,11 +16711,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b18fa49485da12a24fc5d32"
   },
   {
    "id": "yt-ttv-cd-battle-mcr-threecheers-dangerdays",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -16730,7 +16735,8 @@
       "title": "Three Cheers for Sweet Revenge vs Danger Days: tracklist battle"
      }
     }
-   }
+   },
+   "bufferId": "6b18fa3b22af886300e9c6b8"
   },
   {
    "id": "yt-reel-tt-st-pattie",
