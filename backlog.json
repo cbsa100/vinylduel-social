@@ -16986,7 +16986,7 @@
   },
   {
    "id": "yt-reel-cd-quiz-mcr",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -17006,11 +17006,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b1b9cb5d26164b7b9ef9e66"
   },
   {
    "id": "yt-cd-quiz-mcr",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -17032,11 +17033,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b1b9cb6d26164b7b9ef9e67"
   },
   {
    "id": "yt-ttv-cd-quiz-mcr",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -17055,7 +17057,8 @@
       "title": "How well do you know My Chemical Romance?"
      }
     }
-   }
+   },
+   "bufferId": "6b1b9cb8623bb28540509cf3"
   },
   {
    "id": "ig-b2-duel-meteora2",
@@ -17305,7 +17308,7 @@
   },
   {
    "id": "yt-reel-cd-thesmashingpumpkins",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -17325,11 +17328,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b1b9cbdf8a960ad80f2052c"
   },
   {
    "id": "yt-cd-thesmashingpumpkins",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -17351,11 +17355,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b1b9cbf661563a3c28b7eff"
   },
   {
    "id": "yt-ttv-cd-thesmashingpumpkins",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -17374,7 +17379,8 @@
       "title": "The 10 best songs by The Smashing Pumpkins"
      }
     }
-   }
+   },
+   "bufferId": "6b1b9cc0f8a960ad80f2053c"
   },
   {
    "id": "yt-tt-b2-rcpt-isthisit",
