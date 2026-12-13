@@ -17638,7 +17638,7 @@
   },
   {
    "id": "yt-reel-cd-list-changed-hiphop",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -17658,11 +17658,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b1e403274fb13340937c5af"
   },
   {
    "id": "yt-cd-list-changed-hiphop",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -17684,11 +17685,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b1e4044cc218f1d978ba5dd"
   },
   {
    "id": "yt-ttv-cd-list-changed-hiphop",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -17707,7 +17709,8 @@
       "title": "10 Songs That Changed Hip-Hop"
      }
     }
-   }
+   },
+   "bufferId": "6b1e4038bee0e9daaec46840"
   },
   {
    "id": "yt-tt-b2-duel-nfr",
@@ -17925,7 +17928,7 @@
   },
   {
    "id": "yt-reel-cd-battle-lp-hybridtheory-minutestomidnight",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -17945,11 +17948,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b1e403bcc218f1d978ba551"
   },
   {
    "id": "yt-cd-battle-lp-hybridtheory-minutestomidnight",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -17971,11 +17975,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b1e404674fb13340937c897"
   },
   {
    "id": "yt-ttv-cd-battle-lp-hybridtheory-minutestomidnight",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -17994,7 +17999,8 @@
       "title": "Hybrid Theory vs Minutes to Midnight: tracklist battle"
      }
     }
-   }
+   },
+   "bufferId": "6b1e403e57640054285eef2e"
   },
   {
    "id": "yt-reel-tt-st-creep",
