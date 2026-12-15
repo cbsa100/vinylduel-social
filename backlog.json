@@ -18218,7 +18218,7 @@
   },
   {
    "id": "yt-reel-cd-quiz-metallica",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -18238,11 +18238,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b20e2e9a5cb3e7f610ba3b4"
   },
   {
    "id": "yt-cd-quiz-metallica",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -18264,11 +18265,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b20e2ee74ffe4dab45fd689"
   },
   {
    "id": "yt-ttv-cd-quiz-metallica",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -18287,7 +18289,8 @@
       "title": "How well do you know Metallica?"
      }
     }
-   }
+   },
+   "bufferId": "6b20e2efdc6fd2a39f4211bc"
   },
   {
    "id": "yt-ttv-tt-st-creep",
@@ -18529,7 +18532,7 @@
   },
   {
    "id": "yt-reel-cd-rageagainstthemachine",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -18549,11 +18552,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b20e2f5a5cb3e7f610ba3cb"
   },
   {
    "id": "yt-cd-rageagainstthemachine",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -18575,11 +18579,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b20e2f6ef0a7640d3d3cf4b"
   },
   {
    "id": "yt-ttv-cd-rageagainstthemachine",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -18598,7 +18603,8 @@
       "title": "The 10 best songs by Rage Against the Machine"
      }
     }
-   }
+   },
+   "bufferId": "6b20e2f780293ebbbd3e1100"
   },
   {
    "id": "yt-tt-b2-duel-gkmc",
@@ -18816,7 +18822,7 @@
   },
   {
    "id": "yt-reel-cd-list-defined-80s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -18836,11 +18842,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b20e2faa5cb3e7f610ba3d5"
   },
   {
    "id": "yt-cd-list-defined-80s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -18862,11 +18869,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b20e2fd74ffe4dab45fda79"
   },
   {
    "id": "yt-ttv-cd-list-defined-80s",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -18885,7 +18893,8 @@
       "title": "10 Songs That Defined the 80s"
      }
     }
-   }
+   },
+   "bufferId": "6b20e2ffef0a7640d3d3d5b4"
   },
   {
    "id": "ig-b2-tier-chromakopia",
