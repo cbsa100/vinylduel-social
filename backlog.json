@@ -19120,7 +19120,7 @@
   },
   {
    "id": "yt-reel-cd-battle-greenday-dookie-warning",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -19140,11 +19140,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b2386239e2b71323a1f42cd"
   },
   {
    "id": "yt-cd-battle-greenday-dookie-warning",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -19166,11 +19167,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b238631f2e4ce8c6e673ee1"
   },
   {
    "id": "yt-ttv-cd-battle-greenday-dookie-warning",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -19189,7 +19191,8 @@
       "title": "Dookie vs Warning: tracklist battle"
      }
     }
-   }
+   },
+   "bufferId": "6b238627f2e4ce8c6e67367f"
   },
   {
    "id": "yt-reel-tt-st-rooftop",
@@ -19431,7 +19434,7 @@
   },
   {
    "id": "yt-reel-cd-quiz-oliviarodrigo",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -19451,11 +19454,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b2386294de1011d2902c972"
   },
   {
    "id": "yt-cd-quiz-oliviarodrigo",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -19477,11 +19481,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b2386339e2b71323a1f519f"
   },
   {
    "id": "yt-ttv-cd-quiz-oliviarodrigo",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -19500,7 +19505,8 @@
       "title": "How well do you know Olivia Rodrigo?"
      }
     }
-   }
+   },
+   "bufferId": "6b23862cf2e4ce8c6e673e5c"
   },
   {
    "id": "yt-tt-b2-songs-borntodie",
