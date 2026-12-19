@@ -19764,7 +19764,7 @@
   },
   {
    "id": "yt-reel-cd-tool",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -19784,11 +19784,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b2628d74d1fecd24a9008ad"
   },
   {
    "id": "yt-cd-tool",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -19810,11 +19811,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b2628fb26775268ff318526"
   },
   {
    "id": "yt-ttv-cd-tool",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -19833,7 +19835,8 @@
       "title": "The 8 best songs by Tool"
      }
     }
-   }
+   },
+   "bufferId": "6b2628de26775268ff317e45"
   },
   {
    "id": "tt-b2-rcpt-wywh",
@@ -20051,7 +20054,7 @@
   },
   {
    "id": "yt-reel-cd-list-cringiest",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -20071,11 +20074,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b2628e187352906be06a4e2"
   },
   {
    "id": "yt-cd-list-cringiest",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -20097,11 +20101,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b2628fed0c4ec9f2a416641"
   },
   {
    "id": "yt-ttv-cd-list-cringiest",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -20120,7 +20125,8 @@
       "title": "The 10 Cringiest Songs Ever"
      }
     }
-   }
+   },
+   "bufferId": "6b2628e64d1fecd24a9009d3"
   },
   {
    "id": "yt-tt-b2-songs-sos2",
