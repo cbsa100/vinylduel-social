@@ -20344,7 +20344,7 @@
   },
   {
    "id": "yt-reel-cd-battle-greenday-americanidiot-21stcentury",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -20364,11 +20364,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b28cc0d1ade8fa540f00711"
   },
   {
    "id": "yt-cd-battle-greenday-americanidiot-21stcentury",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -20390,11 +20391,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b28cc21544619e160684c41"
   },
   {
    "id": "yt-ttv-cd-battle-greenday-americanidiot-21stcentury",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -20413,7 +20415,8 @@
       "title": "American Idiot vs 21st Century Breakdown: tracklist battle"
      }
     }
-   }
+   },
+   "bufferId": "6b28cc150a2e7b2b42c64127"
   },
   {
    "id": "yt-reel-tt-st-antarctica",
@@ -20663,7 +20666,7 @@
   },
   {
    "id": "yt-reel-cd-quiz-paramore",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -20683,11 +20686,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b28cc1769ca630ae27c9323"
   },
   {
    "id": "yt-cd-quiz-paramore",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -20709,11 +20713,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b28cc230a2e7b2b42c64606"
   },
   {
    "id": "yt-ttv-cd-quiz-paramore",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -20732,7 +20737,8 @@
       "title": "How well do you know Paramore?"
      }
     }
-   }
+   },
+   "bufferId": "6b28cc1b0a2e7b2b42c6428a"
   },
   {
    "id": "yt-ttv-tt-st-antarctica",
