@@ -20964,7 +20964,7 @@
   },
   {
    "id": "yt-reel-cd-stonetemplepilots",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -20984,11 +20984,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b2b6f20e4cc67a486f1d46a"
   },
   {
    "id": "yt-cd-stonetemplepilots",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -21010,11 +21011,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "bufferId": "6b2b6f28a7f3c17585c5c1d7"
   },
   {
    "id": "yt-ttv-cd-stonetemplepilots",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -21033,7 +21035,8 @@
       "title": "The 10 best songs by Stone Temple Pilots"
      }
     }
-   }
+   },
+   "bufferId": "6b2b6f23a7f3c17585c5be3b"
   },
   {
    "id": "yt-reel-tt-st-driverslicense",
