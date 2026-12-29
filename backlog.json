@@ -22243,7 +22243,7 @@
   },
   {
    "id": "yt-reel-cd-list-one-hit-wonders",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -22263,7 +22263,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b3358007cf40506c8811cf2"
   },
   {
    "id": "yt-cd-list-one-hit-wonders",
@@ -22289,11 +22290,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "error": "Buffer limit: YouTube daily posting limit reached"
   },
   {
    "id": "yt-ttv-cd-list-one-hit-wonders",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -22312,7 +22314,8 @@
       "title": "The 10 Greatest One-Hit Wonders"
      }
     }
-   }
+   },
+   "bufferId": "6b33580513c76ae06226363d"
   },
   {
    "id": "ig-b2-songs-okc",
@@ -22516,7 +22519,7 @@
   },
   {
    "id": "yt-reel-cd-battle-americanidiot-corktree",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -22536,7 +22539,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "bufferId": "6b3358127ea0379e2220e50c"
   },
   {
    "id": "yt-cd-battle-americanidiot-corktree",
@@ -22562,11 +22566,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "error": "Buffer limit: YouTube daily posting limit reached"
   },
   {
    "id": "yt-ttv-cd-battle-americanidiot-corktree",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -22585,7 +22590,8 @@
       "title": "American Idiot vs From Under the Cork Tree: tracklist battle"
      }
     }
-   }
+   },
+   "bufferId": "6b335815f01cea63a0de1cb8"
   },
   {
    "id": "yt-reel-stronger",
