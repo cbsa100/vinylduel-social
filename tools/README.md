@@ -11,3 +11,5 @@ Kept here (not in /tmp) so they survive. Python 3 with Pillow + numpy, ffmpeg, y
 - `countdown-shorts/`: the "The 10 Best Songs by X" generator. `make_top10.py "Artist"` finds, downloads
   and renders (58.5 s: YouTube blocks Shorts over 60 s that use claimed music).
 - `add_countdowns.py`, `add_pack_to_backlog.py`, `two_a_day.py`: put posts into `backlog.json` with times.
+- `phone_queue.py` (after `rotation.py`): hands the posts due in the next 10 days to the posting phone instead of Buffer
+  (`"scheduled": true, "poster": "phone"`) and writes `phone-queue.json`, which the phone reads every hour.

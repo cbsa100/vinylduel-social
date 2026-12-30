@@ -1,0 +1,95 @@
+{
+ "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
+ "generated": "2026-12-30T15:23:54+00:00",
+ "jobs": [
+  {
+   "id": "cd-list-cringiest",
+   "label": "The 10 Cringiest Songs Ever",
+   "due": "2026-12-29T18:38:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-cringiest.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "The 10 Cringiest Songs Ever 🎧\n\n10. Freaxxx (Brokencyde)\n9. Gucci Gucci (Kreayshawn)\n8. Respect Yourself (Bruce Willis)\n7. (I Know I Got) Skillz (Shaquille O'Neal)\n6. Good Vibrations (Marky Mark)\n5. Stars Are Blind (Paris Hilton)\n4. Rumors (Lindsay Lohan)\n3. Heartbeat (Don Johnson)\n2. Looking for Freedom (David Hasselhoff)\n1. It's Everyday Bro (Jake Paul)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#cringe #worstsongs #celebrities #top10 #musicranking"
+   },
+   "youtube": {
+    "title": "The 10 Cringiest Songs Ever, Ranked",
+    "description": "The 10 Cringiest Songs Ever, from No. 10 to No. 1. what would you put at No. 1?\n\n10. Freaxxx (Brokencyde)\n9. Gucci Gucci (Kreayshawn)\n8. Respect Yourself (Bruce Willis)\n7. (I Know I Got) Skillz (Shaquille O'Neal)\n6. Good Vibrations (Marky Mark)\n5. Stars Are Blind (Paris Hilton)\n4. Rumors (Lindsay Lohan)\n3. Heartbeat (Don Johnson)\n2. Looking for Freedom (David Hasselhoff)\n1. It's Everyday Bro (Jake Paul)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#cringe #worstsongs #celebrities #top10 #shorts"
+   },
+   "tiktok": {
+    "caption": "the 10 cringiest songs ever. it's everyday bro at No. 1. what would you put there? 👇\n\n#cringe #worstsongs #celebrities #top10 #fyp"
+   }
+  },
+  {
+   "id": "cd-battle-greenday-americanidiot-21stcentury",
+   "label": "American Idiot vs 21st Century Breakdown: tracklist battle",
+   "due": "2026-12-31T02:42:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-greenday-americanidiot-21stcentury.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "American Idiot vs 21st Century Breakdown 🎧 tracklist battle\n.\n.\n.\nTrack 1 against track 1, all the way down. Every round goes to the song VinylDuel users rank higher on its own album.\n\n21st Century Breakdown takes it 7-5. Jesus of Suburbia, Wake Me Up When September Ends, 21st Century Breakdown kept it close.\n\nThink we got it wrong? Rank both albums yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#greenday #punkrock #americanidiot #21stcenturybreakdown #albumbattle"
+   },
+   "youtube": {
+    "title": "American Idiot vs 21st Century Breakdown: Tracklist Battle",
+    "description": "Green Day: American Idiot vs 21st Century Breakdown, track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#greenday #punkrock #albumbattle #shorts"
+   },
+   "tiktok": {
+    "caption": "american idiot vs 21st century breakdown, track by track. which album wins for you? 👇\n\n#greenday #punkrock #americanidiot #21stcenturybreakdown #albumbattle"
+   }
+  },
+  {
+   "id": "cd-list-one-hit-wonders",
+   "label": "The 10 Greatest One-Hit Wonders",
+   "due": "2027-01-07T02:34:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-one-hit-wonders.mp4",
+   "platforms": [
+    "youtube"
+   ],
+   "youtube": {
+    "title": "The 10 Greatest One-Hit Wonders, Ranked",
+    "description": "The 10 Greatest One-Hit Wonders, from No. 10 to No. 1. what would you put at No. 1?\n\n10. Let Her Go (Passenger)\n9. Like a G6 (Far East Movement)\n8. Hey There Delilah (Plain White T's)\n7. A Thousand Miles (Vanessa Carlton)\n6. Kiss Me (Sixpence None the Richer)\n5. Torn (Natalie Imbruglia)\n4. Groove Is in the Heart (Deee-Lite)\n3. 99 Luftballons (Nena)\n2. Tainted Love (Soft Cell)\n1. Come On Eileen (Dexys Midnight Runners)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#onehitwonder #throwback #iconic #top10 #shorts"
+   }
+  },
+  {
+   "id": "cd-battle-americanidiot-corktree",
+   "label": "American Idiot vs From Under the Cork Tree: tracklist battle",
+   "due": "2027-01-08T03:10:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-americanidiot-corktree.mp4",
+   "platforms": [
+    "youtube"
+   ],
+   "youtube": {
+    "title": "American Idiot vs From Under the Cork Tree: Tracklist Battle",
+    "description": "American Idiot (Green Day) vs From Under the Cork Tree (Fall Out Boy), track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#greenday #falloutboy #poppunk #albumbattle #shorts"
+   }
+  },
+  {
+   "id": "cd-quiz-radiohead",
+   "label": "How well do you know Radiohead?",
+   "due": "2027-01-09T02:34:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/quiz-radiohead.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "How well do you know Radiohead? 🎧\n.\n.\n.\n6 songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank every song yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#radiohead #alternative #musicquiz #guessthesong"
+   },
+   "youtube": {
+    "title": "How Well Do You Know Radiohead? Music Quiz",
+    "description": "6 Radiohead songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#radiohead #alternative #musicquiz #shorts"
+   },
+   "tiktok": {
+    "caption": "how well do you know radiohead? 6 songs, easy to super fan. comment your score 👇\n\n#radiohead #alternative #musicquiz #guessthesong"
+   }
+  }
+ ]
+}

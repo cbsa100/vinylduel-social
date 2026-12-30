@@ -15432,7 +15432,7 @@
      }
     }
    },
-   "bufferId": "6b13b445eaa13026b648a83a"
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-cd-battle-mcr-blackparade-threecheers",
@@ -16712,7 +16712,7 @@
      }
     }
    },
-   "bufferId": "6b18fa49485da12a24fc5d32"
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-cd-battle-mcr-threecheers-dangerdays",
@@ -19909,6 +19909,82 @@
    "paused": true
   },
   {
+   "id": "yt-reel-cd-list-cringiest",
+   "scheduled": true,
+   "post": {
+    "channelId": "6adb5ec6778b240e2f9d4ea5",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-29T18:38:00+02:00",
+    "text": "The 10 Cringiest Songs Ever 🎧\n\n10. Freaxxx (Brokencyde)\n9. Gucci Gucci (Kreayshawn)\n8. Respect Yourself (Bruce Willis)\n7. (I Know I Got) Skillz (Shaquille O'Neal)\n6. Good Vibrations (Marky Mark)\n5. Stars Are Blind (Paris Hilton)\n4. Rumors (Lindsay Lohan)\n3. Heartbeat (Don Johnson)\n2. Looking for Freedom (David Hasselhoff)\n1. It's Everyday Bro (Jake Paul)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#cringe #worstsongs #celebrities #top10 #musicranking",
+    "assets": [
+     {
+      "video": {
+       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-cringiest.mp4"
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "poster": "phone"
+  },
+  {
+   "id": "yt-cd-list-cringiest",
+   "scheduled": true,
+   "post": {
+    "channelId": "6adb5f1d778b240e2f9d52af",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-29T18:38:00+02:00",
+    "text": "The 10 Cringiest Songs Ever, from No. 10 to No. 1. what would you put at No. 1?\n\n10. Freaxxx (Brokencyde)\n9. Gucci Gucci (Kreayshawn)\n8. Respect Yourself (Bruce Willis)\n7. (I Know I Got) Skillz (Shaquille O'Neal)\n6. Good Vibrations (Marky Mark)\n5. Stars Are Blind (Paris Hilton)\n4. Rumors (Lindsay Lohan)\n3. Heartbeat (Don Johnson)\n2. Looking for Freedom (David Hasselhoff)\n1. It's Everyday Bro (Jake Paul)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#cringe #worstsongs #celebrities #top10 #shorts",
+    "assets": [
+     {
+      "video": {
+       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-cringiest.mp4"
+      }
+     }
+    ],
+    "metadata": {
+     "youtube": {
+      "title": "The 10 Cringiest Songs Ever, Ranked",
+      "categoryId": "10",
+      "privacy": "public",
+      "madeForKids": false
+     }
+    }
+   },
+   "poster": "phone"
+  },
+  {
+   "id": "yt-ttv-cd-list-cringiest",
+   "scheduled": true,
+   "post": {
+    "channelId": "6adb5f07778b240e2f9d51b0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2026-12-29T18:38:00+02:00",
+    "text": "the 10 cringiest songs ever. it's everyday bro at No. 1. what would you put there? 👇\n\n#cringe #worstsongs #celebrities #top10 #fyp",
+    "assets": [
+     {
+      "video": {
+       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-cringiest.mp4"
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "The 10 Cringiest Songs Ever"
+     }
+    }
+   },
+   "poster": "phone"
+  },
+  {
    "id": "yt-reel-tt-st-myspace",
    "scheduled": false,
    "post": {
@@ -20051,82 +20127,6 @@
     }
    },
    "paused": true
-  },
-  {
-   "id": "yt-reel-cd-list-cringiest",
-   "scheduled": true,
-   "post": {
-    "channelId": "6adb5ec6778b240e2f9d4ea5",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-30T02:40:00+02:00",
-    "text": "The 10 Cringiest Songs Ever 🎧\n\n10. Freaxxx (Brokencyde)\n9. Gucci Gucci (Kreayshawn)\n8. Respect Yourself (Bruce Willis)\n7. (I Know I Got) Skillz (Shaquille O'Neal)\n6. Good Vibrations (Marky Mark)\n5. Stars Are Blind (Paris Hilton)\n4. Rumors (Lindsay Lohan)\n3. Heartbeat (Don Johnson)\n2. Looking for Freedom (David Hasselhoff)\n1. It's Everyday Bro (Jake Paul)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#cringe #worstsongs #celebrities #top10 #musicranking",
-    "assets": [
-     {
-      "video": {
-       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-cringiest.mp4"
-      }
-     }
-    ],
-    "metadata": {
-     "instagram": {
-      "type": "reel",
-      "shouldShareToFeed": true
-     }
-    }
-   },
-   "bufferId": "6b2628e187352906be06a4e2"
-  },
-  {
-   "id": "yt-cd-list-cringiest",
-   "scheduled": true,
-   "post": {
-    "channelId": "6adb5f1d778b240e2f9d52af",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-30T02:40:00+02:00",
-    "text": "The 10 Cringiest Songs Ever, from No. 10 to No. 1. what would you put at No. 1?\n\n10. Freaxxx (Brokencyde)\n9. Gucci Gucci (Kreayshawn)\n8. Respect Yourself (Bruce Willis)\n7. (I Know I Got) Skillz (Shaquille O'Neal)\n6. Good Vibrations (Marky Mark)\n5. Stars Are Blind (Paris Hilton)\n4. Rumors (Lindsay Lohan)\n3. Heartbeat (Don Johnson)\n2. Looking for Freedom (David Hasselhoff)\n1. It's Everyday Bro (Jake Paul)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#cringe #worstsongs #celebrities #top10 #shorts",
-    "assets": [
-     {
-      "video": {
-       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-cringiest.mp4"
-      }
-     }
-    ],
-    "metadata": {
-     "youtube": {
-      "title": "The 10 Cringiest Songs Ever, Ranked",
-      "categoryId": "10",
-      "privacy": "public",
-      "madeForKids": false
-     }
-    }
-   },
-   "bufferId": "6b2628fed0c4ec9f2a416641"
-  },
-  {
-   "id": "yt-ttv-cd-list-cringiest",
-   "scheduled": true,
-   "post": {
-    "channelId": "6adb5f07778b240e2f9d51b0",
-    "schedulingType": "automatic",
-    "mode": "customScheduled",
-    "dueAt": "2026-12-30T02:40:00+02:00",
-    "text": "the 10 cringiest songs ever. it's everyday bro at No. 1. what would you put there? 👇\n\n#cringe #worstsongs #celebrities #top10 #fyp",
-    "assets": [
-     {
-      "video": {
-       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-cringiest.mp4"
-      }
-     }
-    ],
-    "metadata": {
-     "tiktok": {
-      "title": "The 10 Cringiest Songs Ever"
-     }
-    }
-   },
-   "bufferId": "6b2628e64d1fecd24a9009d3"
   },
   {
    "id": "yt-tt-b2-songs-sos2",
@@ -20365,7 +20365,7 @@
      }
     }
    },
-   "bufferId": "6b28cc0d1ade8fa540f00711"
+   "poster": "phone"
   },
   {
    "id": "yt-cd-battle-greenday-americanidiot-21stcentury",
@@ -20392,7 +20392,7 @@
      }
     }
    },
-   "bufferId": "6b28cc21544619e160684c41"
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-cd-battle-greenday-americanidiot-21stcentury",
@@ -20416,7 +20416,7 @@
      }
     }
    },
-   "bufferId": "6b28cc150a2e7b2b42c64127"
+   "poster": "phone"
   },
   {
    "id": "yt-reel-tt-st-antarctica",
@@ -22268,7 +22268,7 @@
   },
   {
    "id": "yt-cd-list-one-hit-wonders",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -22291,7 +22291,8 @@
      }
     }
    },
-   "error": "Buffer limit: YouTube daily posting limit reached"
+   "error": "Buffer limit: YouTube daily posting limit reached",
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-cd-list-one-hit-wonders",
@@ -22544,7 +22545,7 @@
   },
   {
    "id": "yt-cd-battle-americanidiot-corktree",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -22567,7 +22568,8 @@
      }
     }
    },
-   "error": "Buffer limit: YouTube daily posting limit reached"
+   "error": "Buffer limit: YouTube daily posting limit reached",
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-cd-battle-americanidiot-corktree",
@@ -22795,7 +22797,7 @@
   },
   {
    "id": "yt-reel-cd-quiz-radiohead",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -22815,11 +22817,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "poster": "phone"
   },
   {
    "id": "yt-cd-quiz-radiohead",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -22841,11 +22844,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-cd-quiz-radiohead",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -22864,7 +22868,8 @@
       "title": "How well do you know Radiohead?"
      }
     }
-   }
+   },
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-stronger",
