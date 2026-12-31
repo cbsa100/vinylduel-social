@@ -1,6 +1,6 @@
 {
  "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
- "generated": "2026-12-31T01:26:31+00:00",
+ "generated": "2026-12-31T06:48:59+00:00",
  "jobs": [
   {
    "id": "cd-list-cringiest",
