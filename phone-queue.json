@@ -1,6 +1,6 @@
 {
  "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
- "generated": "2026-12-30T15:23:54+00:00",
+ "generated": "2026-12-31T01:26:31+00:00",
  "jobs": [
   {
    "id": "cd-list-cringiest",
@@ -45,16 +45,150 @@
    }
   },
   {
+   "id": "cd-quiz-paramore",
+   "label": "How well do you know Paramore?",
+   "due": "2027-01-01T02:59:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/quiz-paramore.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "How well do you know Paramore? 🎧\n.\n.\n.\n6 songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank every song yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#paramore #poppunk #musicquiz #guessthesong"
+   },
+   "youtube": {
+    "title": "How Well Do You Know Paramore? Music Quiz",
+    "description": "6 Paramore songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#paramore #poppunk #musicquiz #shorts"
+   },
+   "tiktok": {
+    "caption": "how well do you know paramore? 6 songs, easy to super fan. comment your score 👇\n\n#paramore #poppunk #musicquiz #guessthesong"
+   }
+  },
+  {
+   "id": "cd-stonetemplepilots",
+   "label": "The 10 Best Songs by Stone Temple Pilots",
+   "due": "2027-01-02T02:47:00+02:00",
+   "video_url": "https://cbsa100.github.io/vinylduel-social/video/cd-stonetemplepilots.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "The 10 best songs by Stone Temple Pilots, ranked 🎧\n\n10. Crackerman\n9. Trippin' on a Hole in A Paper Heart\n8. Big Bang Baby\n7. Wicked Garden\n6. Sex Type Thing\n5. Vasoline\n4. Sour Girl\n3. Creep\n2. Plush\n1. Interstate Love Song\n\nDisagree with this order? Rank Stone Temple Pilots yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#stonetemplepilots #scottweiland #grunge #top10 #musicranking"
+   },
+   "youtube": {
+    "title": "The 10 Best Songs by Stone Temple Pilots, Ranked",
+    "description": "Stone Temple Pilots' 10 best songs, from No. 10 to No. 1. what's your No. 1?\n\n10. Crackerman\n9. Trippin' on a Hole in A Paper Heart\n8. Big Bang Baby\n7. Wicked Garden\n6. Sex Type Thing\n5. Vasoline\n4. Sour Girl\n3. Creep\n2. Plush\n1. Interstate Love Song\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#stonetemplepilots #scottweiland #grunge #top10 #shorts"
+   },
+   "tiktok": {
+    "caption": "the 10 best songs by stone temple pilots. interstate love song at No. 1, crackerman at No. 10. what's your No. 1? 👇\n\n#stonetemplepilots #scottweiland #grunge #top10 #musicranking"
+   }
+  },
+  {
+   "id": "cd-list-worst-2010s",
+   "label": "The 10 Worst Songs of the 2010s",
+   "due": "2027-01-03T02:52:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-worst-2010s.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "The 10 Worst Songs of the 2010s 🎧\n\n10. When We Stand Together (Nickelback)\n9. Cruise (Florida Georgia Line)\n8. The Time (Dirty Bit) (Black Eyed Peas)\n7. Fancy (Iggy Azalea)\n6. Wiggle (Jason Derulo)\n5. Watch Me (Whip/Nae Nae) (Silentó)\n4. Gucci Gang (Lil Pump)\n3. The Fox (Ylvis)\n2. Sexy and I Know It (LMFAO)\n1. Blurred Lines (Robin Thicke)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#2010s #2010smusic #worstsongs #top10 #musicranking"
+   },
+   "youtube": {
+    "title": "The 10 Worst Songs of the 2010s, Ranked",
+    "description": "The 10 Worst Songs of the 2010s, from No. 10 to No. 1. what would you put at No. 1?\n\n10. When We Stand Together (Nickelback)\n9. Cruise (Florida Georgia Line)\n8. The Time (Dirty Bit) (Black Eyed Peas)\n7. Fancy (Iggy Azalea)\n6. Wiggle (Jason Derulo)\n5. Watch Me (Whip/Nae Nae) (Silentó)\n4. Gucci Gang (Lil Pump)\n3. The Fox (Ylvis)\n2. Sexy and I Know It (LMFAO)\n1. Blurred Lines (Robin Thicke)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#2010s #2010smusic #worstsongs #top10 #shorts"
+   },
+   "tiktok": {
+    "caption": "the 10 worst songs of the 2010s. blurred lines at No. 1. what would you put there? 👇\n\n#2010s #2010smusic #worstsongs #top10 #fyp"
+   }
+  },
+  {
+   "id": "cd-battle-blackparade-corktree",
+   "label": "The Black Parade vs From Under the Cork Tree: tracklist battle",
+   "due": "2027-01-04T03:05:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-blackparade-corktree.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "The Black Parade vs From Under the Cork Tree 🎧 tracklist battle\n.\n.\n.\nTrack 1 against track 1, all the way down. Every round goes to the song VinylDuel users rank higher on its own album.\n\nThe Black Parade takes it 8-5. Cancer, House of Wolves, Sugar, We're Goin Down kept it close.\n\nThink we got it wrong? Rank both albums yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#mychemicalromance #falloutboy #emo #theblackparade #fromunderthecorktree"
+   },
+   "youtube": {
+    "title": "The Black Parade vs From Under the Cork Tree: Tracklist Battle",
+    "description": "The Black Parade (My Chemical Romance) vs From Under the Cork Tree (Fall Out Boy), track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#mychemicalromance #falloutboy #emo #albumbattle #shorts"
+   },
+   "tiktok": {
+    "caption": "the black parade vs from under the cork tree, track by track. which album wins for you? 👇\n\n#mychemicalromance #falloutboy #emo #theblackparade #fromunderthecorktree"
+   }
+  },
+  {
+   "id": "cd-quiz-queen",
+   "label": "How well do you know Queen?",
+   "due": "2027-01-05T02:58:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/quiz-queen.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "How well do you know Queen? 🎧\n.\n.\n.\n6 songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank every song yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#queen #classicrock #musicquiz #guessthesong"
+   },
+   "youtube": {
+    "title": "How Well Do You Know Queen? Music Quiz",
+    "description": "6 Queen songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#queen #classicrock #musicquiz #shorts"
+   },
+   "tiktok": {
+    "caption": "how well do you know queen? 6 songs, easy to super fan. comment your score 👇\n\n#queen #classicrock #musicquiz #guessthesong"
+   }
+  },
+  {
+   "id": "cd-radiohead",
+   "label": "The 10 Best Songs by Radiohead",
+   "due": "2027-01-06T03:01:00+02:00",
+   "video_url": "https://cbsa100.github.io/vinylduel-social/video/cd-radiohead.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "The 10 best songs by Radiohead, ranked 🎧\n\n10. House of Cards\n9. Jigsaw Falling Into Place\n8. Street Spirit\n7. Daydreaming\n6. Lotus Flower\n5. Fake Plastic Trees\n4. High and Dry\n3. Karma Police\n2. No Surprises\n1. Creep\n\nDisagree with this order? Rank Radiohead yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#radiohead #thomyorke #alternative #top10 #musicranking"
+   },
+   "youtube": {
+    "title": "The 10 Best Songs by Radiohead, Ranked",
+    "description": "Radiohead's 10 best songs, from No. 10 to No. 1. what's your No. 1?\n\n10. House of Cards\n9. Jigsaw Falling Into Place\n8. Street Spirit\n7. Daydreaming\n6. Lotus Flower\n5. Fake Plastic Trees\n4. High and Dry\n3. Karma Police\n2. No Surprises\n1. Creep\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#radiohead #thomyorke #alternative #top10 #shorts"
+   },
+   "tiktok": {
+    "caption": "the 10 best songs by radiohead. creep at No. 1, house of cards at No. 10. what's your No. 1? 👇\n\n#radiohead #thomyorke #alternative #top10 #musicranking"
+   }
+  },
+  {
    "id": "cd-list-one-hit-wonders",
    "label": "The 10 Greatest One-Hit Wonders",
    "due": "2027-01-07T02:34:00+02:00",
    "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-one-hit-wonders.mp4",
    "platforms": [
-    "youtube"
+    "youtube",
+    "instagram",
+    "tiktok"
    ],
+   "instagram": {
+    "caption": "The 10 Greatest One-Hit Wonders 🎧\n\n10. Let Her Go (Passenger)\n9. Like a G6 (Far East Movement)\n8. Hey There Delilah (Plain White T's)\n7. A Thousand Miles (Vanessa Carlton)\n6. Kiss Me (Sixpence None the Richer)\n5. Torn (Natalie Imbruglia)\n4. Groove Is in the Heart (Deee-Lite)\n3. 99 Luftballons (Nena)\n2. Tainted Love (Soft Cell)\n1. Come On Eileen (Dexys Midnight Runners)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#onehitwonder #throwback #iconic #top10 #musicranking"
+   },
    "youtube": {
     "title": "The 10 Greatest One-Hit Wonders, Ranked",
     "description": "The 10 Greatest One-Hit Wonders, from No. 10 to No. 1. what would you put at No. 1?\n\n10. Let Her Go (Passenger)\n9. Like a G6 (Far East Movement)\n8. Hey There Delilah (Plain White T's)\n7. A Thousand Miles (Vanessa Carlton)\n6. Kiss Me (Sixpence None the Richer)\n5. Torn (Natalie Imbruglia)\n4. Groove Is in the Heart (Deee-Lite)\n3. 99 Luftballons (Nena)\n2. Tainted Love (Soft Cell)\n1. Come On Eileen (Dexys Midnight Runners)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#onehitwonder #throwback #iconic #top10 #shorts"
+   },
+   "tiktok": {
+    "caption": "the 10 greatest one-hit wonders. come on eileen at No. 1. what would you put there? 👇\n\n#onehitwonder #throwback #iconic #top10 #fyp"
    }
   },
   {
@@ -63,11 +197,19 @@
    "due": "2027-01-08T03:10:00+02:00",
    "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-americanidiot-corktree.mp4",
    "platforms": [
-    "youtube"
+    "youtube",
+    "instagram",
+    "tiktok"
    ],
+   "instagram": {
+    "caption": "American Idiot vs From Under the Cork Tree 🎧 tracklist battle\n.\n.\n.\nTrack 1 against track 1, all the way down. Every round goes to the song VinylDuel users rank higher on its own album.\n\nIt's a tie, 6-6. Settle it in the comments. She's a Rebel, Xo, Holiday kept it close.\n\nThink we got it wrong? Rank both albums yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#greenday #falloutboy #poppunk #americanidiot #fromunderthecorktree"
+   },
    "youtube": {
     "title": "American Idiot vs From Under the Cork Tree: Tracklist Battle",
     "description": "American Idiot (Green Day) vs From Under the Cork Tree (Fall Out Boy), track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#greenday #falloutboy #poppunk #albumbattle #shorts"
+   },
+   "tiktok": {
+    "caption": "american idiot vs from under the cork tree, track by track. which album wins for you? 👇\n\n#greenday #falloutboy #poppunk #americanidiot #fromunderthecorktree"
    }
   },
   {
@@ -89,6 +231,27 @@
    },
    "tiktok": {
     "caption": "how well do you know radiohead? 6 songs, easy to super fan. comment your score 👇\n\n#radiohead #alternative #musicquiz #guessthesong"
+   }
+  },
+  {
+   "id": "cd-list-defined-2000s",
+   "label": "10 Songs That Defined the 2000s",
+   "due": "2027-01-10T02:48:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-defined-2000s.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "10 Songs That Defined the 2000s 🎧\n\n10. Rehab (Amy Winehouse)\n9. SexyBack (Justin Timberlake)\n8. Since U Been Gone (Kelly Clarkson)\n7. Yeah! (Usher)\n6. In da Club (50 Cent)\n5. Crazy (Gnarls Barkley)\n4. Toxic (Britney Spears)\n3. Lose Yourself (Eminem)\n2. Mr. Brightside (The Killers)\n1. Hey Ya! (OutKast)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#2000s #2000smusic #throwback #top10 #musicranking"
+   },
+   "youtube": {
+    "title": "10 Songs That Defined the 2000s, Ranked",
+    "description": "10 Songs That Defined the 2000s, from No. 10 to No. 1. what would you put at No. 1?\n\n10. Rehab (Amy Winehouse)\n9. SexyBack (Justin Timberlake)\n8. Since U Been Gone (Kelly Clarkson)\n7. Yeah! (Usher)\n6. In da Club (50 Cent)\n5. Crazy (Gnarls Barkley)\n4. Toxic (Britney Spears)\n3. Lose Yourself (Eminem)\n2. Mr. Brightside (The Killers)\n1. Hey Ya! (OutKast)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#2000s #2000smusic #throwback #top10 #shorts"
+   },
+   "tiktok": {
+    "caption": "10 songs that defined the 2000s. hey ya! at No. 1. what would you put there? 👇\n\n#2000s #2000smusic #throwback #top10 #fyp"
    }
   }
  ]
