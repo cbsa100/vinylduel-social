@@ -10,6 +10,10 @@ rotation.py keeps its time, as it does for posts in Buffer) and "poster": "phone
 ("bufferId") stay with Buffer; a video can be split (for example YouTube on the phone, Instagram and TikTok in
 Buffer), and then the phone posts only its own apps.
 
+A photo post (TikTok slideshow) is handed over by hand: its backlog item gets "scheduled": true, "poster": "phone"
+and image assets; its job then has "images" (instead of "video_url"), and tiktok.title / tiktok.sound from the
+item's metadata.tiktok (the song is picked from TikTok's Favorites on the phone, where it was put by hand).
+
 Usage (repo root, after tools/rotation.py):  python3 tools/phone_queue.py [--days 10]
 Running it twice changes nothing more.
 """
@@ -32,6 +36,10 @@ def video_url(post):
         u = (a.get("video") or {}).get("url")
         if u: return u
     return None
+
+
+def image_urls(post):
+    return [u for a in post.get("assets", []) for u in [(a.get("image") or {}).get("url")] if u]
 
 
 def main():
@@ -62,8 +70,11 @@ def main():
                                    "video_url": video_url(p), "platforms": []})
         if dt.datetime.fromisoformat(j["due"]) != dt.datetime.fromisoformat(p["dueAt"]):
             problems.append(f"{base}: the apps have different times ({j['due']} / {p['dueAt']})")
-        if video_url(p) != j["video_url"]:
+        if video_url(p) != j.get("video_url"):
             problems.append(f"{base}: the apps use different video files")
+        if image_urls(p):                                        # a photo post (slideshow): the phone shares the pictures
+            j["images"] = image_urls(p)
+            if not j.get("video_url"): j.pop("video_url", None)
         j["platforms"].append(plat)
         if plat == "youtube":
             title = ((p.get("metadata") or {}).get("youtube") or {}).get("title")
@@ -71,6 +82,13 @@ def main():
             j["youtube"] = {"title": title or j["label"], "description": p["text"]}
         else:
             j[plat] = {"caption": p["text"]}
+            tt = (p.get("metadata") or {}).get("tiktok") or {}
+            if plat == "tiktok" and j.get("images"):
+                # photo post: TikTok's title field, and the song to pick from TikTok's Favorites (put there by hand)
+                if tt.get("title"):
+                    j[plat]["title"] = tt["title"]
+                    if j["label"] == j["id"]: j["label"] = tt["title"]
+                if tt.get("sound"): j[plat]["sound"] = tt["sound"]
     for j in jobs.values():
         j["platforms"].sort(key=ORDER.index)
         if j["label"] == j["id"] and "youtube" in j: j["label"] = j["youtube"]["title"]

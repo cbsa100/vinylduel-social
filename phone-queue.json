@@ -1,6 +1,6 @@
 {
  "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
- "generated": "2027-01-01T12:07:17+00:00",
+ "generated": "2027-01-01T12:39:36+00:00",
  "jobs": [
   {
    "id": "cd-battle-greenday-americanidiot-21stcentury",
@@ -42,6 +42,28 @@
    },
    "tiktok": {
     "caption": "how well do you know paramore? 6 songs, easy to super fan. comment your score 👇\n\n#paramore #poppunk #musicquiz #guessthesong"
+   }
+  },
+  {
+   "id": "tt-tier2-blonde",
+   "label": "Blonde tier list (Frank Ocean): every song ranked",
+   "due": "2027-01-01T19:41:00+02:00",
+   "platforms": [
+    "tiktok"
+   ],
+   "images": [
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-blonde/01.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-blonde/02.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-blonde/03.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-blonde/04.jpg"
+   ],
+   "tiktok": {
+    "caption": "blonde tier list, every song ranked by the vinylduel community. nights is No. 1, and self control got the most No. 1 votes but lands 3rd. what would you move? 👇\n\n#frankocean #blonde #rnb #tierlist #albumranking",
+    "title": "Blonde tier list (Frank Ocean): every song ranked",
+    "sound": {
+     "title": "Self Control",
+     "artist": "Frank Ocean"
+    }
    }
   },
   {
@@ -87,6 +109,28 @@
    }
   },
   {
+   "id": "tt-tier2-blackparade",
+   "label": "The Black Parade tier list (My Chemical Romance): every song ranked",
+   "due": "2027-01-02T19:36:00+02:00",
+   "platforms": [
+    "tiktok"
+   ],
+   "images": [
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-blackparade/01.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-blackparade/02.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-blackparade/03.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-blackparade/04.jpg"
+   ],
+   "tiktok": {
+    "caption": "the black parade tier list, every song ranked by the vinylduel community. famous last words beats welcome to the black parade. what would you move? 👇\n\n#mychemicalromance #theblackparade #mcr #emo #tierlist",
+    "title": "The Black Parade tier list (My Chemical Romance): every song ranked",
+    "sound": {
+     "title": "Welcome to the Black Parade",
+     "artist": "My Chemical Romance"
+    }
+   }
+  },
+  {
    "id": "cd-list-worst-2010s",
    "label": "The 10 Worst Songs of the 2010s",
    "due": "2027-01-03T02:52:00+02:00",
@@ -105,6 +149,28 @@
    },
    "tiktok": {
     "caption": "the 10 worst songs of the 2010s. blurred lines at No. 1. what would you put there? 👇\n\n#2010s #2010smusic #worstsongs #top10 #fyp"
+   }
+  },
+  {
+   "id": "tt-tier2-nevermind",
+   "label": "Nevermind tier list (Nirvana): every song ranked",
+   "due": "2027-01-03T19:48:00+02:00",
+   "platforms": [
+    "tiktok"
+   ],
+   "images": [
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-nevermind/01.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-nevermind/02.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-nevermind/03.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-nevermind/04.jpg"
+   ],
+   "tiktok": {
+    "caption": "nevermind tier list, every song ranked by the vinylduel community. drain you beats smells like teen spirit. what would you move? 👇\n\n#nirvana #nevermind #grunge #90smusic #tierlist",
+    "title": "Nevermind tier list (Nirvana): every song ranked",
+    "sound": {
+     "title": "Smells Like Teen Spirit",
+     "artist": "Nirvana"
+    }
    }
   },
   {
@@ -129,6 +195,28 @@
    }
   },
   {
+   "id": "tt-tier2-dookie",
+   "label": "Dookie tier list (Green Day): every song ranked",
+   "due": "2027-01-04T19:33:00+02:00",
+   "platforms": [
+    "tiktok"
+   ],
+   "images": [
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-dookie/01.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-dookie/02.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-dookie/03.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-dookie/04.jpg"
+   ],
+   "tiktok": {
+    "caption": "dookie tier list, every song ranked by the vinylduel community. longview is No. 1, basket case only 3rd. what would you move? 👇\n\n#greenday #dookie #poppunk #90smusic #tierlist",
+    "title": "Dookie tier list (Green Day): every song ranked",
+    "sound": {
+     "title": "Basket Case",
+     "artist": "Green Day"
+    }
+   }
+  },
+  {
    "id": "cd-quiz-queen",
    "label": "How well do you know Queen?",
    "due": "2027-01-05T02:58:00+02:00",
@@ -150,6 +238,28 @@
    }
   },
   {
+   "id": "tt-tier2-meteora",
+   "label": "Meteora tier list (Linkin Park): every song ranked",
+   "due": "2027-01-05T19:44:00+02:00",
+   "platforms": [
+    "tiktok"
+   ],
+   "images": [
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-meteora/01.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-meteora/02.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-meteora/03.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-meteora/04.jpg"
+   ],
+   "tiktok": {
+    "caption": "meteora tier list, every song ranked by the vinylduel community. faint is No. 1 and numb is only 5th. what would you move? 👇\n\n#linkinpark #meteora #numetal #chesterbennington #tierlist",
+    "title": "Meteora tier list (Linkin Park): every song ranked",
+    "sound": {
+     "title": "Numb",
+     "artist": "Linkin Park"
+    }
+   }
+  },
+  {
    "id": "cd-radiohead",
    "label": "The 10 Best Songs by Radiohead",
    "due": "2027-01-06T03:01:00+02:00",
@@ -168,6 +278,28 @@
    },
    "tiktok": {
     "caption": "the 10 best songs by radiohead. creep at No. 1, house of cards at No. 10. what's your No. 1? 👇\n\n#radiohead #thomyorke #alternative #top10 #musicranking"
+   }
+  },
+  {
+   "id": "tt-tier2-toxicity",
+   "label": "Toxicity tier list (System Of A Down): every song ranked",
+   "due": "2027-01-06T19:39:00+02:00",
+   "platforms": [
+    "tiktok"
+   ],
+   "images": [
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-toxicity/01.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-toxicity/02.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-toxicity/03.jpg",
+    "https://cbsa100.github.io/vinylduel-social/tiktok/tt-tier2-toxicity/04.jpg"
+   ],
+   "tiktok": {
+    "caption": "toxicity tier list, every song ranked by the vinylduel community. aerials is No. 1, chop suey! only 3rd. what would you move? 👇\n\n#systemofadown #toxicity #soad #numetal #tierlist",
+    "title": "Toxicity tier list (System Of A Down): every song ranked",
+    "sound": {
+     "title": "Chop Suey!",
+     "artist": "System Of A Down"
+    }
    }
   },
   {
