@@ -1,6 +1,6 @@
 {
  "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
- "generated": "2027-01-01T12:39:36+00:00",
+ "generated": "2027-01-01T16:18:00+00:00",
  "jobs": [
   {
    "id": "cd-battle-greenday-americanidiot-21stcentury",
@@ -77,10 +77,10 @@
     "tiktok"
    ],
    "instagram": {
-    "caption": "Jack White wrote it at a soundcheck, got an \"it's okay\", and saved it for a Bond movie that never called. Now every stadium sings it 🏟️ Which song's story should we tell next? #thewhitestripes #sevennationarmy #jackwhite #songstories #rockmusic"
+    "caption": "Jack White wrote it at a soundcheck, got an \"it's okay\", and saved it for a Bond movie that never called. Now every stadium sings it 🏟️\n\nWhich song's story should we tell next? Rank any album, two songs at a time, on the VinylDuel app: free on iPhone and Android, link in bio.\n\n#thewhitestripes #sevennationarmy #jackwhite #songstories #rockmusic"
    },
    "tiktok": {
-    "caption": "the riff he saved for james bond 🎸 which song next? #sevennationarmy #thewhitestripes #jackwhite #songstory #rock"
+    "caption": "the riff he saved for james bond 🎸 which song next?\n\nrank any album, two songs at a time: vinylduel.app (free on iphone and android)\n\n#sevennationarmy #thewhitestripes #jackwhite #songstory #rock"
    },
    "youtube": {
     "title": "Seven Nation Army Was Saved for a James Bond Movie | Seven Nation Army Explained",
