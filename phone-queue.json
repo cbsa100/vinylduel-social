@@ -1,6 +1,6 @@
 {
  "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
- "generated": "2027-01-01T06:49:08+00:00",
+ "generated": "2027-01-01T12:07:17+00:00",
  "jobs": [
   {
    "id": "cd-battle-greenday-americanidiot-21stcentury",
@@ -42,6 +42,27 @@
    },
    "tiktok": {
     "caption": "how well do you know paramore? 6 songs, easy to super fan. comment your score 👇\n\n#paramore #poppunk #musicquiz #guessthesong"
+   }
+  },
+  {
+   "id": "story-seven-nation-army",
+   "label": "Seven Nation Army Was Saved for a James Bond Movie | Seven Nation Army Explained",
+   "due": "2027-01-01T22:56:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/story-seven-nation-army.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "Jack White wrote it at a soundcheck, got an \"it's okay\", and saved it for a Bond movie that never called. Now every stadium sings it 🏟️ Which song's story should we tell next? #thewhitestripes #sevennationarmy #jackwhite #songstories #rockmusic"
+   },
+   "tiktok": {
+    "caption": "the riff he saved for james bond 🎸 which song next? #sevennationarmy #thewhitestripes #jackwhite #songstory #rock"
+   },
+   "youtube": {
+    "title": "Seven Nation Army Was Saved for a James Bond Movie | Seven Nation Army Explained",
+    "description": "How a soundcheck riff that got an \"it's okay\" ended up in every stadium. Jack White saved Seven Nation Army for a James Bond theme that never came, so it opened Elephant instead. Which song's story should we tell next?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nSong: Seven Nation Army by The White Stripes.\n\n#thewhitestripes #sevennationarmy #jackwhite #songstories #shorts"
    }
   },
   {

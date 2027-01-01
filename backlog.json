@@ -20936,6 +20936,82 @@
    "paused": true
   },
   {
+   "id": "yt-reel-story-seven-nation-army",
+   "scheduled": true,
+   "post": {
+    "channelId": "6adb5ec6778b240e2f9d4ea5",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T22:56:00+02:00",
+    "text": "Jack White wrote it at a soundcheck, got an \"it's okay\", and saved it for a Bond movie that never called. Now every stadium sings it 🏟️ Which song's story should we tell next? #thewhitestripes #sevennationarmy #jackwhite #songstories #rockmusic",
+    "assets": [
+     {
+      "video": {
+       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/story-seven-nation-army.mp4"
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "poster": "phone"
+  },
+  {
+   "id": "yt-ttv-story-seven-nation-army",
+   "scheduled": true,
+   "post": {
+    "channelId": "6adb5f07778b240e2f9d51b0",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T22:56:00+02:00",
+    "text": "the riff he saved for james bond 🎸 which song next? #sevennationarmy #thewhitestripes #jackwhite #songstory #rock",
+    "assets": [
+     {
+      "video": {
+       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/story-seven-nation-army.mp4"
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Seven Nation Army Was Saved for a James Bond Movie"
+     }
+    }
+   },
+   "poster": "phone"
+  },
+  {
+   "id": "yt-story-seven-nation-army",
+   "scheduled": true,
+   "post": {
+    "channelId": "6adb5f1d778b240e2f9d52af",
+    "schedulingType": "automatic",
+    "mode": "customScheduled",
+    "dueAt": "2027-01-01T22:56:00+02:00",
+    "text": "How a soundcheck riff that got an \"it's okay\" ended up in every stadium. Jack White saved Seven Nation Army for a James Bond theme that never came, so it opened Elephant instead. Which song's story should we tell next?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nSong: Seven Nation Army by The White Stripes.\n\n#thewhitestripes #sevennationarmy #jackwhite #songstories #shorts",
+    "assets": [
+     {
+      "video": {
+       "url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/story-seven-nation-army.mp4"
+      }
+     }
+    ],
+    "metadata": {
+     "youtube": {
+      "title": "Seven Nation Army Was Saved for a James Bond Movie | Seven Nation Army Explained",
+      "categoryId": "10",
+      "privacy": "public",
+      "madeForKids": false
+     }
+    }
+   },
+   "poster": "phone"
+  },
+  {
    "id": "yt-tt-b2-songs-ram",
    "scheduled": false,
    "post": {
