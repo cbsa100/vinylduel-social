@@ -4,7 +4,7 @@ Dates every automatic video that isn't in Buffer yet (and, given a file, adds ne
 
 ONE video a day (since 23 Nov 2026), the same video at the same minute on Instagram, TikTok and YouTube, in the
 US evening (19:30-20:10 US Eastern = 02:30-03:10 Israel the next day). The types rotate: artist countdown ->
-list video -> album battle -> music quiz (a type that runs out drops out). Two a day (20-23 Nov) broke on
+list video -> album battle -> music quiz -> song story (a type that runs out drops out; song stories since 2027-01-01). Two a day (20-23 Nov) broke on
 YouTube: Buffer's free plan allows only 2 YouTube posts in any rolling 24 hours, and the US-evening post was
 always the third, so it failed ("The daily posting limit for this channel has been reached").
 
@@ -12,7 +12,7 @@ Posts already in Buffer keep their time (the apps that aren't in Buffer yet foll
 touched. Running it twice changes nothing more.
 
 Usage (repo root):  python3 tools/rotation.py [new_videos.json]
-new_videos.json: [{"kind": "battle"|"quiz", "slug": "...", "url": "https://...mp4", "title": "...",
+new_videos.json: [{"kind": "battle"|"quiz"|"story", "slug": "...", "url": "https://...mp4", "title": "...",
                    "ig": "...", "tt": "...", "yt_title": "...", "yt": "..."}]
 """
 import datetime as dt, json, random, sys
@@ -20,13 +20,13 @@ from zoneinfo import ZoneInfo
 
 TZ, ET = ZoneInfo("Asia/Jerusalem"), ZoneInfo("America/New_York")
 IG, TT, YT = "6adb5ec6778b240e2f9d4ea5", "6adb5f07778b240e2f9d51b0", "6adb5f1d778b240e2f9d52af"
-ORDER = ["countdown", "list", "battle", "quiz"]
+ORDER = ["countdown", "list", "battle", "quiz", "story"]
 SLOTS = {"afternoon": (15 * 60 + 30, 16 * 60 + 10), "evening": (19 * 60 + 30, 20 * 60 + 10)}   # US Eastern
 
 
 def kind_of(base):
     return "list" if base.startswith("cd-list-") else "battle" if base.startswith("cd-battle-") else \
-           "quiz" if base.startswith("cd-quiz-") else "countdown"
+           "quiz" if base.startswith("cd-quiz-") else "story" if base.startswith("cd-story-") else "countdown"
 
 
 
