@@ -1,6 +1,6 @@
 {
  "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
- "generated": "2027-01-01T16:18:00+00:00",
+ "generated": "2027-01-01T21:35:40+00:00",
  "jobs": [
   {
    "id": "cd-battle-greenday-americanidiot-21stcentury",
@@ -85,6 +85,27 @@
    "youtube": {
     "title": "Seven Nation Army Was Saved for a James Bond Movie | Seven Nation Army Explained",
     "description": "How a soundcheck riff that got an \"it's okay\" ended up in every stadium. Jack White saved Seven Nation Army for a James Bond theme that never came, so it opened Elephant instead. Which song's story should we tell next?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nSong: Seven Nation Army by The White Stripes.\n\n#thewhitestripes #sevennationarmy #jackwhite #songstories #shorts"
+   }
+  },
+  {
+   "id": "story-every-breath-you-take",
+   "label": "Sting Calls This Wedding Favourite Sinister | Every Breath You Take Explained",
+   "due": "2027-01-01T23:50:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/story-every-breath-you-take.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "Couples pick Every Breath You Take for their first dance. Sting wrote it in Jamaica in 1982, at the desk in Ian Fleming's old house, while his first marriage was falling apart, and he says it's about jealousy and surveillance. When one couple told him it was their wedding song, he thought: good luck 💍\n\nWhich song's story should we tell next? Rank any album, two songs at a time, on the VinylDuel app: free on iPhone and Android, link in bio.\n\n#thepolice #sting #everybreathyoutake #songstories #80smusic"
+   },
+   "tiktok": {
+    "caption": "the wedding song that's secretly about surveillance 👀 did you know?\n\nrank any album, two songs at a time: vinylduel.app (free on iphone and android)\n\n#thepolice #sting #everybreathyoutake #songstory #80smusic"
+   },
+   "youtube": {
+    "title": "Sting Calls This Wedding Favourite Sinister | Every Breath You Take Explained",
+    "description": "Sting wrote Every Breath You Take in Jamaica in 1982, at the house where Ian Fleming wrote James Bond, while his first marriage was falling apart. It spent eight weeks at No. 1 in America and became a wedding favourite, but Sting says it's about jealousy and surveillance.\n\nRank your favourite songs on VinylDuel: https://vinylduel.app\n\nSong: Every Breath You Take by The Police.\n\n#thepolice #sting #everybreathyoutake #songstories #80smusic"
    }
   },
   {
