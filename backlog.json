@@ -23277,7 +23277,7 @@
   },
   {
    "id": "yt-reel-cd-battle-inrainbows-am",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5ec6778b240e2f9d4ea5",
     "schedulingType": "automatic",
@@ -23297,11 +23297,12 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "poster": "phone"
   },
   {
    "id": "yt-cd-battle-inrainbows-am",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f1d778b240e2f9d52af",
     "schedulingType": "automatic",
@@ -23323,11 +23324,12 @@
       "madeForKids": false
      }
     }
-   }
+   },
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-cd-battle-inrainbows-am",
-   "scheduled": false,
+   "scheduled": true,
    "post": {
     "channelId": "6adb5f07778b240e2f9d51b0",
     "schedulingType": "automatic",
@@ -23346,7 +23348,8 @@
       "title": "In Rainbows vs AM: tracklist battle"
      }
     }
-   }
+   },
+   "poster": "phone"
   },
   {
    "id": "yt-ttv-am",

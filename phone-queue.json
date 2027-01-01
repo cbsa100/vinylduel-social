@@ -1,28 +1,7 @@
 {
  "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
- "generated": "2026-12-31T06:48:59+00:00",
+ "generated": "2027-01-01T06:49:08+00:00",
  "jobs": [
-  {
-   "id": "cd-list-cringiest",
-   "label": "The 10 Cringiest Songs Ever",
-   "due": "2026-12-29T18:38:00+02:00",
-   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-cringiest.mp4",
-   "platforms": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "instagram": {
-    "caption": "The 10 Cringiest Songs Ever 🎧\n\n10. Freaxxx (Brokencyde)\n9. Gucci Gucci (Kreayshawn)\n8. Respect Yourself (Bruce Willis)\n7. (I Know I Got) Skillz (Shaquille O'Neal)\n6. Good Vibrations (Marky Mark)\n5. Stars Are Blind (Paris Hilton)\n4. Rumors (Lindsay Lohan)\n3. Heartbeat (Don Johnson)\n2. Looking for Freedom (David Hasselhoff)\n1. It's Everyday Bro (Jake Paul)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#cringe #worstsongs #celebrities #top10 #musicranking"
-   },
-   "youtube": {
-    "title": "The 10 Cringiest Songs Ever, Ranked",
-    "description": "The 10 Cringiest Songs Ever, from No. 10 to No. 1. what would you put at No. 1?\n\n10. Freaxxx (Brokencyde)\n9. Gucci Gucci (Kreayshawn)\n8. Respect Yourself (Bruce Willis)\n7. (I Know I Got) Skillz (Shaquille O'Neal)\n6. Good Vibrations (Marky Mark)\n5. Stars Are Blind (Paris Hilton)\n4. Rumors (Lindsay Lohan)\n3. Heartbeat (Don Johnson)\n2. Looking for Freedom (David Hasselhoff)\n1. It's Everyday Bro (Jake Paul)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#cringe #worstsongs #celebrities #top10 #shorts"
-   },
-   "tiktok": {
-    "caption": "the 10 cringiest songs ever. it's everyday bro at No. 1. what would you put there? 👇\n\n#cringe #worstsongs #celebrities #top10 #fyp"
-   }
-  },
   {
    "id": "cd-battle-greenday-americanidiot-21stcentury",
    "label": "American Idiot vs 21st Century Breakdown: tracklist battle",
@@ -252,6 +231,27 @@
    },
    "tiktok": {
     "caption": "10 songs that defined the 2000s. hey ya! at No. 1. what would you put there? 👇\n\n#2000s #2000smusic #throwback #top10 #fyp"
+   }
+  },
+  {
+   "id": "cd-battle-inrainbows-am",
+   "label": "In Rainbows vs AM: tracklist battle",
+   "due": "2027-01-11T03:07:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-inrainbows-am.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "In Rainbows vs AM 🎧 tracklist battle\n.\n.\n.\nTrack 1 against track 1, all the way down. Every round goes to the song VinylDuel users rank higher on its own album.\n\nAM takes it 6-4.\n\nThink we got it wrong? Rank both albums yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#radiohead #arcticmonkeys #indierock #inrainbows #am"
+   },
+   "youtube": {
+    "title": "In Rainbows vs AM: Tracklist Battle",
+    "description": "In Rainbows (Radiohead) vs AM (Arctic Monkeys), track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#radiohead #arcticmonkeys #indierock #albumbattle #shorts"
+   },
+   "tiktok": {
+    "caption": "in rainbows vs am, track by track. which album wins for you? 👇\n\n#radiohead #arcticmonkeys #indierock #inrainbows #am"
    }
   }
  ]
