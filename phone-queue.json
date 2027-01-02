@@ -1,28 +1,7 @@
 {
  "about": "What the posting phone posts, and when (written by tools/phone_queue.py; read by the phone every hour). due = Israel time. Each job lists only the apps the phone posts.",
- "generated": "2027-01-01T22:09:09+00:00",
+ "generated": "2027-01-02T01:31:01+00:00",
  "jobs": [
-  {
-   "id": "cd-battle-greenday-americanidiot-21stcentury",
-   "label": "American Idiot vs 21st Century Breakdown: tracklist battle",
-   "due": "2026-12-31T02:42:00+02:00",
-   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-greenday-americanidiot-21stcentury.mp4",
-   "platforms": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "instagram": {
-    "caption": "American Idiot vs 21st Century Breakdown 🎧 tracklist battle\n.\n.\n.\nTrack 1 against track 1, all the way down. Every round goes to the song VinylDuel users rank higher on its own album.\n\n21st Century Breakdown takes it 7-5. Jesus of Suburbia, Wake Me Up When September Ends, 21st Century Breakdown kept it close.\n\nThink we got it wrong? Rank both albums yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#greenday #punkrock #americanidiot #21stcenturybreakdown #albumbattle"
-   },
-   "youtube": {
-    "title": "American Idiot vs 21st Century Breakdown: Tracklist Battle",
-    "description": "Green Day: American Idiot vs 21st Century Breakdown, track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#greenday #punkrock #albumbattle #shorts"
-   },
-   "tiktok": {
-    "caption": "american idiot vs 21st century breakdown, track by track. which album wins for you? 👇\n\n#greenday #punkrock #americanidiot #21stcenturybreakdown #albumbattle"
-   }
-  },
   {
    "id": "cd-quiz-paramore",
    "label": "How well do you know Paramore?",
@@ -152,24 +131,24 @@
    }
   },
   {
-   "id": "cd-list-worst-2010s",
-   "label": "The 10 Worst Songs of the 2010s",
+   "id": "cd-story-satisfaction",
+   "label": "Keith Richards wrote the Satisfaction riff in his sleep",
    "due": "2027-01-03T02:52:00+02:00",
-   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-worst-2010s.mp4",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/story-satisfaction.mp4",
    "platforms": [
     "youtube",
     "instagram",
     "tiktok"
    ],
    "instagram": {
-    "caption": "The 10 Worst Songs of the 2010s 🎧\n\n10. When We Stand Together (Nickelback)\n9. Cruise (Florida Georgia Line)\n8. The Time (Dirty Bit) (Black Eyed Peas)\n7. Fancy (Iggy Azalea)\n6. Wiggle (Jason Derulo)\n5. Watch Me (Whip/Nae Nae) (Silentó)\n4. Gucci Gang (Lil Pump)\n3. The Fox (Ylvis)\n2. Sexy and I Know It (LMFAO)\n1. Blurred Lines (Robin Thicke)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#2010s #2010smusic #worstsongs #top10 #musicranking"
-   },
-   "youtube": {
-    "title": "The 10 Worst Songs of the 2010s, Ranked",
-    "description": "The 10 Worst Songs of the 2010s, from No. 10 to No. 1. what would you put at No. 1?\n\n10. When We Stand Together (Nickelback)\n9. Cruise (Florida Georgia Line)\n8. The Time (Dirty Bit) (Black Eyed Peas)\n7. Fancy (Iggy Azalea)\n6. Wiggle (Jason Derulo)\n5. Watch Me (Whip/Nae Nae) (Silentó)\n4. Gucci Gang (Lil Pump)\n3. The Fox (Ylvis)\n2. Sexy and I Know It (LMFAO)\n1. Blurred Lines (Robin Thicke)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#2010s #2010smusic #worstsongs #top10 #shorts"
+    "caption": "Keith Richards woke up in the night, recorded a riff on the tape recorder by his bed, and went back to sleep. The next morning the tape had two minutes of guitar and then him snoring. That riff became Satisfaction 🎸\n\nWhich song's story should we tell next? Rank any album, two songs at a time, on the VinylDuel app: free on iPhone and Android, link in bio.\n\n#therollingstones #satisfaction #keithrichards #songstories #classicrock"
    },
    "tiktok": {
-    "caption": "the 10 worst songs of the 2010s. blurred lines at No. 1. what would you put there? 👇\n\n#2010s #2010smusic #worstsongs #top10 #fyp"
+    "caption": "this riff was recorded half asleep 😴 would you have guessed?\n\nrank any album, two songs at a time: vinylduel.app (free on iphone and android)\n\n#therollingstones #satisfaction #keithrichards #songstory #classicrock"
+   },
+   "youtube": {
+    "title": "Keith Richards Wrote the Satisfaction Riff in His Sleep | Satisfaction Explained",
+    "description": "Keith Richards recorded the Satisfaction riff in the middle of the night and went back to sleep. The fuzz guitar was only meant to stand in for horns, and Keith didn't want it released. It became the Rolling Stones' first No. 1 in America.\n\nRank your favourite songs on VinylDuel: https://vinylduel.app\n\n#therollingstones #satisfaction #keithrichards #songstories #classicrock"
    }
   },
   {
@@ -195,24 +174,24 @@
    }
   },
   {
-   "id": "cd-battle-blackparade-corktree",
-   "label": "The Black Parade vs From Under the Cork Tree: tracklist battle",
+   "id": "cd-list-worst-2010s",
+   "label": "The 10 Worst Songs of the 2010s",
    "due": "2027-01-04T03:05:00+02:00",
-   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-blackparade-corktree.mp4",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-worst-2010s.mp4",
    "platforms": [
     "youtube",
     "instagram",
     "tiktok"
    ],
    "instagram": {
-    "caption": "The Black Parade vs From Under the Cork Tree 🎧 tracklist battle\n.\n.\n.\nTrack 1 against track 1, all the way down. Every round goes to the song VinylDuel users rank higher on its own album.\n\nThe Black Parade takes it 8-5. Cancer, House of Wolves, Sugar, We're Goin Down kept it close.\n\nThink we got it wrong? Rank both albums yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#mychemicalromance #falloutboy #emo #theblackparade #fromunderthecorktree"
+    "caption": "The 10 Worst Songs of the 2010s 🎧\n\n10. When We Stand Together (Nickelback)\n9. Cruise (Florida Georgia Line)\n8. The Time (Dirty Bit) (Black Eyed Peas)\n7. Fancy (Iggy Azalea)\n6. Wiggle (Jason Derulo)\n5. Watch Me (Whip/Nae Nae) (Silentó)\n4. Gucci Gang (Lil Pump)\n3. The Fox (Ylvis)\n2. Sexy and I Know It (LMFAO)\n1. Blurred Lines (Robin Thicke)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#2010s #2010smusic #worstsongs #top10 #musicranking"
    },
    "youtube": {
-    "title": "The Black Parade vs From Under the Cork Tree: Tracklist Battle",
-    "description": "The Black Parade (My Chemical Romance) vs From Under the Cork Tree (Fall Out Boy), track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#mychemicalromance #falloutboy #emo #albumbattle #shorts"
+    "title": "The 10 Worst Songs of the 2010s, Ranked",
+    "description": "The 10 Worst Songs of the 2010s, from No. 10 to No. 1. what would you put at No. 1?\n\n10. When We Stand Together (Nickelback)\n9. Cruise (Florida Georgia Line)\n8. The Time (Dirty Bit) (Black Eyed Peas)\n7. Fancy (Iggy Azalea)\n6. Wiggle (Jason Derulo)\n5. Watch Me (Whip/Nae Nae) (Silentó)\n4. Gucci Gang (Lil Pump)\n3. The Fox (Ylvis)\n2. Sexy and I Know It (LMFAO)\n1. Blurred Lines (Robin Thicke)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#2010s #2010smusic #worstsongs #top10 #shorts"
    },
    "tiktok": {
-    "caption": "the black parade vs from under the cork tree, track by track. which album wins for you? 👇\n\n#mychemicalromance #falloutboy #emo #theblackparade #fromunderthecorktree"
+    "caption": "the 10 worst songs of the 2010s. blurred lines at No. 1. what would you put there? 👇\n\n#2010s #2010smusic #worstsongs #top10 #fyp"
    }
   },
   {
@@ -238,24 +217,24 @@
    }
   },
   {
-   "id": "cd-quiz-queen",
-   "label": "How well do you know Queen?",
+   "id": "cd-battle-blackparade-corktree",
+   "label": "The Black Parade vs From Under the Cork Tree: tracklist battle",
    "due": "2027-01-05T02:58:00+02:00",
-   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/quiz-queen.mp4",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-blackparade-corktree.mp4",
    "platforms": [
     "youtube",
     "instagram",
     "tiktok"
    ],
    "instagram": {
-    "caption": "How well do you know Queen? 🎧\n.\n.\n.\n6 songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank every song yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#queen #classicrock #musicquiz #guessthesong"
+    "caption": "The Black Parade vs From Under the Cork Tree 🎧 tracklist battle\n.\n.\n.\nTrack 1 against track 1, all the way down. Every round goes to the song VinylDuel users rank higher on its own album.\n\nThe Black Parade takes it 8-5. Cancer, House of Wolves, Sugar, We're Goin Down kept it close.\n\nThink we got it wrong? Rank both albums yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#mychemicalromance #falloutboy #emo #theblackparade #fromunderthecorktree"
    },
    "youtube": {
-    "title": "How Well Do You Know Queen? Music Quiz",
-    "description": "6 Queen songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#queen #classicrock #musicquiz #shorts"
+    "title": "The Black Parade vs From Under the Cork Tree: Tracklist Battle",
+    "description": "The Black Parade (My Chemical Romance) vs From Under the Cork Tree (Fall Out Boy), track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#mychemicalromance #falloutboy #emo #albumbattle #shorts"
    },
    "tiktok": {
-    "caption": "how well do you know queen? 6 songs, easy to super fan. comment your score 👇\n\n#queen #classicrock #musicquiz #guessthesong"
+    "caption": "the black parade vs from under the cork tree, track by track. which album wins for you? 👇\n\n#mychemicalromance #falloutboy #emo #theblackparade #fromunderthecorktree"
    }
   },
   {
@@ -281,24 +260,24 @@
    }
   },
   {
-   "id": "cd-radiohead",
-   "label": "The 10 Best Songs by Radiohead",
+   "id": "cd-quiz-queen",
+   "label": "How well do you know Queen?",
    "due": "2027-01-06T03:01:00+02:00",
-   "video_url": "https://cbsa100.github.io/vinylduel-social/video/cd-radiohead.mp4",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/quiz-queen.mp4",
    "platforms": [
     "youtube",
     "instagram",
     "tiktok"
    ],
    "instagram": {
-    "caption": "The 10 best songs by Radiohead, ranked 🎧\n\n10. House of Cards\n9. Jigsaw Falling Into Place\n8. Street Spirit\n7. Daydreaming\n6. Lotus Flower\n5. Fake Plastic Trees\n4. High and Dry\n3. Karma Police\n2. No Surprises\n1. Creep\n\nDisagree with this order? Rank Radiohead yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#radiohead #thomyorke #alternative #top10 #musicranking"
+    "caption": "How well do you know Queen? 🎧\n.\n.\n.\n6 songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank every song yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#queen #classicrock #musicquiz #guessthesong"
    },
    "youtube": {
-    "title": "The 10 Best Songs by Radiohead, Ranked",
-    "description": "Radiohead's 10 best songs, from No. 10 to No. 1. what's your No. 1?\n\n10. House of Cards\n9. Jigsaw Falling Into Place\n8. Street Spirit\n7. Daydreaming\n6. Lotus Flower\n5. Fake Plastic Trees\n4. High and Dry\n3. Karma Police\n2. No Surprises\n1. Creep\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#radiohead #thomyorke #alternative #top10 #shorts"
+    "title": "How Well Do You Know Queen? Music Quiz",
+    "description": "6 Queen songs, from easy to super fan. Guess each one before the answer shows, then comment your score out of 6.\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#queen #classicrock #musicquiz #shorts"
    },
    "tiktok": {
-    "caption": "the 10 best songs by radiohead. creep at No. 1, house of cards at No. 10. what's your No. 1? 👇\n\n#radiohead #thomyorke #alternative #top10 #musicranking"
+    "caption": "how well do you know queen? 6 songs, easy to super fan. comment your score 👇\n\n#queen #classicrock #musicquiz #guessthesong"
    }
   },
   {
@@ -324,9 +303,51 @@
    }
   },
   {
+   "id": "cd-radiohead",
+   "label": "The 10 Best Songs by Radiohead",
+   "due": "2027-01-07T02:34:00+02:00",
+   "video_url": "https://cbsa100.github.io/vinylduel-social/video/cd-radiohead.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "The 10 best songs by Radiohead, ranked 🎧\n\n10. House of Cards\n9. Jigsaw Falling Into Place\n8. Street Spirit\n7. Daydreaming\n6. Lotus Flower\n5. Fake Plastic Trees\n4. High and Dry\n3. Karma Police\n2. No Surprises\n1. Creep\n\nDisagree with this order? Rank Radiohead yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#radiohead #thomyorke #alternative #top10 #musicranking"
+   },
+   "youtube": {
+    "title": "The 10 Best Songs by Radiohead, Ranked",
+    "description": "Radiohead's 10 best songs, from No. 10 to No. 1. what's your No. 1?\n\n10. House of Cards\n9. Jigsaw Falling Into Place\n8. Street Spirit\n7. Daydreaming\n6. Lotus Flower\n5. Fake Plastic Trees\n4. High and Dry\n3. Karma Police\n2. No Surprises\n1. Creep\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#radiohead #thomyorke #alternative #top10 #shorts"
+   },
+   "tiktok": {
+    "caption": "the 10 best songs by radiohead. creep at No. 1, house of cards at No. 10. what's your No. 1? 👇\n\n#radiohead #thomyorke #alternative #top10 #musicranking"
+   }
+  },
+  {
+   "id": "cd-story-sweet-child-o-mine",
+   "label": "Slash Called the Sweet Child O' Mine Riff a Joke",
+   "due": "2027-01-08T03:10:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/story-sweet-child-o-mine.mp4",
+   "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "instagram": {
+    "caption": "Slash came up with the Sweet Child O' Mine riff while fooling around and called it a joke, a \"circus melody\". He didn't even like the song at first. Izzy Stradlin played chords behind it, Axl Rose wrote words about Erin Everly, and it became Guns N' Roses' only No. 1 in America.\n\nWhich song's story should we tell next? Rank any album, two songs at a time, on the VinylDuel app: free on iPhone and Android, link in bio.\n\n#gunsnroses #sweetchildomine #slash #80srock #songstory"
+   },
+   "tiktok": {
+    "caption": "slash called this riff a joke and didn't even like the song. would you have guessed?\n\nrank any album, two songs at a time: vinylduel.app (free on iphone and android)\n\n#gunsnroses #sweetchildomine #slash #80srock #songstory"
+   },
+   "youtube": {
+    "title": "Slash Called This Riff a Joke | Sweet Child O' Mine Explained",
+    "description": "Slash came up with the Sweet Child O' Mine riff while fooling around in 1986 and called it a joke, a \"circus melody\". Izzy Stradlin played chords behind it, Axl Rose wrote words about his girlfriend Erin Everly, and the ending came from Axl asking where the song should go. It became Guns N' Roses' only No. 1 in America, and in 2019 the first 1980s music video to pass a billion views on YouTube.\n\nRank your favourite songs on VinylDuel: https://vinylduel.app\n\n#gunsnroses #sweetchildomine #slash #80srock #songstory"
+   }
+  },
+  {
    "id": "cd-list-one-hit-wonders",
    "label": "The 10 Greatest One-Hit Wonders",
-   "due": "2027-01-07T02:34:00+02:00",
+   "due": "2027-01-09T02:34:00+02:00",
    "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-one-hit-wonders.mp4",
    "platforms": [
     "youtube",
@@ -347,7 +368,7 @@
   {
    "id": "cd-battle-americanidiot-corktree",
    "label": "American Idiot vs From Under the Cork Tree: tracklist battle",
-   "due": "2027-01-08T03:10:00+02:00",
+   "due": "2027-01-10T02:48:00+02:00",
    "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-americanidiot-corktree.mp4",
    "platforms": [
     "youtube",
@@ -368,7 +389,7 @@
   {
    "id": "cd-quiz-radiohead",
    "label": "How well do you know Radiohead?",
-   "due": "2027-01-09T02:34:00+02:00",
+   "due": "2027-01-11T03:07:00+02:00",
    "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/quiz-radiohead.mp4",
    "platforms": [
     "youtube",
@@ -387,45 +408,24 @@
    }
   },
   {
-   "id": "cd-list-defined-2000s",
-   "label": "10 Songs That Defined the 2000s",
-   "due": "2027-01-10T02:48:00+02:00",
-   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/list-defined-2000s.mp4",
+   "id": "cd-story-smells-like-teen-spirit",
+   "label": "Smells Like Teen Spirit Is Named After a Deodorant Kurt Cobain Had Never Heard Of",
+   "due": "2027-01-12T02:35:00+02:00",
+   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/story-smells-like-teen-spirit.mp4",
    "platforms": [
     "youtube",
     "instagram",
     "tiktok"
    ],
    "instagram": {
-    "caption": "10 Songs That Defined the 2000s 🎧\n\n10. Rehab (Amy Winehouse)\n9. SexyBack (Justin Timberlake)\n8. Since U Been Gone (Kelly Clarkson)\n7. Yeah! (Usher)\n6. In da Club (50 Cent)\n5. Crazy (Gnarls Barkley)\n4. Toxic (Britney Spears)\n3. Lose Yourself (Eminem)\n2. Mr. Brightside (The Killers)\n1. Hey Ya! (OutKast)\n\nDisagree with this order? Rank your own favourites on the VinylDuel app, free on iPhone and Android. Link in bio.\n\nClips from the official music videos.\n\n#2000s #2000smusic #throwback #top10 #musicranking"
-   },
-   "youtube": {
-    "title": "10 Songs That Defined the 2000s, Ranked",
-    "description": "10 Songs That Defined the 2000s, from No. 10 to No. 1. what would you put at No. 1?\n\n10. Rehab (Amy Winehouse)\n9. SexyBack (Justin Timberlake)\n8. Since U Been Gone (Kelly Clarkson)\n7. Yeah! (Usher)\n6. In da Club (50 Cent)\n5. Crazy (Gnarls Barkley)\n4. Toxic (Britney Spears)\n3. Lose Yourself (Eminem)\n2. Mr. Brightside (The Killers)\n1. Hey Ya! (OutKast)\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\nClips from the official music videos.\n\n#2000s #2000smusic #throwback #top10 #shorts"
+    "caption": "In 1990, Kathleen Hanna of Bikini Kill wrote \"Kurt smells like Teen Spirit\" on Kurt Cobain's bedroom wall. Teen Spirit was a deodorant, but Kurt took the line as a rebel slogan and asked her if he could use it as a song title. It became the title of Nirvana's biggest hit.\n\nWhich song's story should we tell next? Rank any album, two songs at a time, on the VinylDuel app: free on iPhone and Android, link in bio.\n\n#nirvana #kurtcobain #smellsliketeenspirit #grunge #90smusic"
    },
    "tiktok": {
-    "caption": "10 songs that defined the 2000s. hey ya! at No. 1. what would you put there? 👇\n\n#2000s #2000smusic #throwback #top10 #fyp"
-   }
-  },
-  {
-   "id": "cd-battle-inrainbows-am",
-   "label": "In Rainbows vs AM: tracklist battle",
-   "due": "2027-01-11T03:07:00+02:00",
-   "video_url": "https://raw.githubusercontent.com/cbsa100/vinylduel-social/media/battle-inrainbows-am.mp4",
-   "platforms": [
-    "youtube",
-    "instagram",
-    "tiktok"
-   ],
-   "instagram": {
-    "caption": "In Rainbows vs AM 🎧 tracklist battle\n.\n.\n.\nTrack 1 against track 1, all the way down. Every round goes to the song VinylDuel users rank higher on its own album.\n\nAM takes it 6-4.\n\nThink we got it wrong? Rank both albums yourself on the VinylDuel app, free on iPhone and Android. Link in bio.\n\n#radiohead #arcticmonkeys #indierock #inrainbows #am"
+    "caption": "nirvana's biggest song is named after a deodorant kurt cobain had never heard of. did you know?\n\nrank any album, two songs at a time: vinylduel.app (free on iphone and android)\n\n#nirvana #kurtcobain #smellsliketeenspirit #grunge #90smusic"
    },
    "youtube": {
-    "title": "In Rainbows vs AM: Tracklist Battle",
-    "description": "In Rainbows (Radiohead) vs AM (Arctic Monkeys), track 1 against track 1. Every round goes to the song VinylDuel users rank higher on its own album. Which one wins for you?\n\nRank any album, two songs at a time: vinylduel.app (free on iPhone and Android)\n\n#radiohead #arcticmonkeys #indierock #albumbattle #shorts"
-   },
-   "tiktok": {
-    "caption": "in rainbows vs am, track by track. which album wins for you? 👇\n\n#radiohead #arcticmonkeys #indierock #inrainbows #am"
+    "title": "Kurt Cobain Named It After a Deodorant He'd Never Heard Of | Smells Like Teen Spirit Explained",
+    "description": "In 1990, Kathleen Hanna of Bikini Kill wrote \"Kurt smells like Teen Spirit\" on Kurt Cobain's bedroom wall. Teen Spirit was a deodorant his girlfriend Tobi Vail wore, but Kurt read the line as a rebel slogan and made it a song title. In January 1992, Nevermind knocked Michael Jackson's Dangerous off No. 1.\n\nRank your favourite songs on VinylDuel: https://vinylduel.app\n\n#nirvana #kurtcobain #smellsliketeenspirit #grunge #90smusic"
    }
   }
  ]

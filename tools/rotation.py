@@ -20,7 +20,8 @@ from zoneinfo import ZoneInfo
 
 TZ, ET = ZoneInfo("Asia/Jerusalem"), ZoneInfo("America/New_York")
 IG, TT, YT = "6adb5ec6778b240e2f9d4ea5", "6adb5f07778b240e2f9d51b0", "6adb5f1d778b240e2f9d52af"
-ORDER = ["countdown", "list", "battle", "quiz", "story"]
+ORDER = ["story", "list", "battle", "quiz", "countdown"]   # the user, 2027-01-02: a song story, then one of each other type, then a
+                                                          # story again ("1 animation, then one of each type, then animation again")
 SLOTS = {"afternoon": (15 * 60 + 30, 16 * 60 + 10), "evening": (19 * 60 + 30, 20 * 60 + 10)}   # US Eastern
 
 
